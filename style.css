@@ -780,35 +780,16 @@ nav a[aria-current="page"] {
     }
 }
 
-/* Two repeating skies with different spacings keep the stars irregular. */
-:root {
-    --distant-stars:
-        radial-gradient(circle at 19px 43px, #dfedff91 .55px, transparent 1.45px),
-        radial-gradient(circle at 142px 119px, #adbfe268 .6px, transparent 1.1px),
-        radial-gradient(circle at 61px 173px, #f6e6ca70 .45px, transparent 1.2px),
-        radial-gradient(circle at 208px 17px, #bcd8ff78 .6px, transparent 1.3px),
-        radial-gradient(circle at 93px 81px, #e4ebff8c .8px, transparent 1.6px);
-    --sky-spacing: 227px 193px, 227px 193px, 271px 229px, 271px 229px, 367px 293px;
-}
+/* Distant stars tile across the full page behind its content. */
 html body {
+    min-height: 100vh;
     background-color: #080b14;
-    background-image: var(--distant-stars);
-    background-size: var(--sky-spacing);
+    background-image:
+        radial-gradient(circle at 18% 31%, #eff6ff 1px, transparent 1.85px),
+        radial-gradient(circle at 62% 74%, #a5c2e7 0.8px, transparent 1.65px),
+        radial-gradient(circle at 41% 18%, #c9d6ec 0.7px, transparent 1.5px),
+        radial-gradient(circle at 83% 56%, #ebdccc 1px, transparent 1.8px),
+        radial-gradient(circle at 37% 86%, #9ab0c7 0.8px, transparent 1.5px);
+    background-size: 157px 149px, 183px 173px, 137px 161px, 277px 239px, 211px 191px;
 }
 .background-animation { display: none; }
-.orbit-hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background-image: var(--distant-stars);
-    background-size: var(--sky-spacing);
-    mask-image: linear-gradient(to right, black, transparent 63%);
-}
-@media (max-width: 760px) {
-    .orbit-hero .orbit-copy {
-        background-image: var(--distant-stars);
-        background-size: var(--sky-spacing);
-    }
-    .orbit-hero::before { display: none; }
-}
