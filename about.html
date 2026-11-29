@@ -25,53 +25,27 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="about.html">About</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <section class="hero">
-        <h2>About CJ'S Web Solutions</h2>
-
-        <p>
-            Building modern websites for small businesses, professionals, and growing brands.
-        </p>
-    </section>
-
-    <section class="about-section">
-        <h2>My Story</h2>
-
-        <div class="about-container">
-            <img
-                src="images/CJStineback.jpg"
-                alt="CJ"
-                class="profile-pic"
-            >
-
-            <div class="about-text">
-                <p>
-                    Hi, I'm CJ, founder of CJ'S Web Solutions.
-                </p>
-
-                <p>
-                    I grew up in Haughton, Louisiana. I've always had a fascination with computers. 
-                   From third grade being the computer guy for the class to high school learning CMD and crtl U source code. 
-                   I've never really had any tutor for learning this stuff, so I just got my hands on tech and just started learning, man. 
-                   One day at a time. 
-                   Of course, Like a lot of people the first thing I ever coded was Hello World. 
-                   Now my Hello World is a whole lot different! I welcome you. To my project, CJ's Web Solutions. 
-                   This project isn't just a website building business. It's a culmination of a cybersecurity journey, projects, and crazy ideas. 
-                   That I hope will inspire others in their dreams.  
-                    
-                    -Thank you
-                </p>
-
-                <p>
-                    Creator - CJ Stineback                      Founded - 2026
-                </p>
-            </div>
+    <main>
+    <section class="founder-story">
+        <h1>About CJ’s Web Solutions</h1>
+        <div class="founder-photos">
+            <img src="images/CJStineback.jpg" alt="CJ, founder of CJ’s Web Solutions">
+            <!-- To add the second photo, replace the empty span with an img and descriptive alt text. -->
+            <span class="future-photo" aria-hidden="true"></span>
         </div>
+        <p>Hi, I’m CJ. I grew up in Haughton, Louisiana, and by third grade I was already the kid my class turned to when a computer acted up.</p>
+        <details>
+            <summary>Read my story</summary>
+            <p>In high school, I played around with Command Prompt and used Ctrl+U to peek at the code behind websites. I taught myself by getting my hands on whatever tech I could find and figuring it out one day at a time.</p>
+            <p>Like a lot of people, the first thing I wrote was “Hello, world!” In 2026, I started CJ’s Web Solutions. This site is my way of saying hello again. It’s where I build websites, share what I’m learning about cybersecurity, and try out some of my crazier ideas.</p>
+            <p>I hope something you find here gives you a reason to try an idea of your own. Thanks for stopping by.</p>
+        </details>
     </section>
 
     <section class="about-section">
@@ -111,6 +85,8 @@
 
         <a href="contact.html" class="btn">Contact Me</a>
     </section>
+
+    </main>
 
     <footer>
         <button class="sky-toggle" type="button" hidden>Play starfield</button>
