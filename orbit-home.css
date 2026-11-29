@@ -1,4 +1,4 @@
-body { background: #08090f; color: #f7f3ee; }
+body { background-color: #08090f; color: #f7f3ee; }
 header { background: #090b13ed; border-bottom: 1px solid #292936; }
 nav a[aria-current] { color: #bce5ff; }
 .orbit-hero { position: relative; isolation: isolate; display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; min-height: 68vh; padding-block: clamp(3rem,8vw,8rem); }
@@ -22,7 +22,24 @@ main > section + section h2 { text-align: left; color: #f3ece5; }
 
 @media(max-width:760px) {
     .orbit-hero { display: flex; flex-direction: column; align-items: stretch; padding: 0; }
-    .orbit-copy { padding: 2.5rem 1.25rem 1rem; background: #05070c; }
+    .orbit-copy { padding: 2.5rem 1.25rem 1rem; background-color: #05070c; }
     .space-window { position: relative; aspect-ratio: 16/9; z-index: 0; }
     .space-window::after { background: linear-gradient(#05070c,transparent 25%); }
+}
+
+/* Brighter pinpoints at uneven intervals survive laptop display scaling. */
+html body {
+    --distant-stars:
+        radial-gradient(circle at 18% 31%, #eff6ff 1px, transparent 1.85px),
+        radial-gradient(circle at 62% 74%, #a5c2e7 0.8px, transparent 1.65px),
+        radial-gradient(circle at 41% 18%, #c9d6ec 0.7px, transparent 1.5px),
+        radial-gradient(circle at 83% 56%, #ebdccc 1px, transparent 1.8px),
+        radial-gradient(circle at 37% 86%, #9ab0c7 0.8px, transparent 1.5px);
+    --sky-spacing: 157px 149px, 183px 173px, 137px 161px, 277px 239px, 211px 191px;
+}
+.orbit-hero::before { display: none; }
+.space-window::after {
+    background-image: var(--distant-stars), linear-gradient(90deg,#05070cf5,transparent 85%);
+    background-size: var(--sky-spacing), 100% 100%;
+    mask-image: linear-gradient(90deg, black 35%, transparent 75%);
 }
