@@ -10,11 +10,10 @@
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 <body>
+    <video class="sky-film" muted loop playsinline preload="none" poster="assets/space-sky.webp" aria-hidden="true"></video>
+    <script defer src="space-sky.js"></script>
 
-    <div class="background-animation" aria-hidden="true">
-        <span></span><span></span><span></span>
-        <span></span><span></span><span></span>
-    </div>
+    
 
     <header>
         <nav>
@@ -110,6 +109,7 @@
     </main>
 
     <footer>
+        <button class="sky-toggle" type="button" hidden>Play starfield</button>
         <p>&copy; 2026 CJ'S Web Solutions. All Rights Reserved.</p>
     </footer>
 
