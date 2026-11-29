@@ -791,11 +791,12 @@ html body { min-height: 100vh; background: transparent; isolation: isolate; }
     height: 100%;
     object-fit: cover;
     pointer-events: none;
-    opacity: .78;
+    opacity: 1;
 }
 body > header {
-    background: rgba(0,0,0,.42);
+    background: transparent;
     backdrop-filter: none;
-    border-bottom: 1px solid rgba(214,232,255,.17);
+    border-bottom: 0;
+    text-shadow: 0 1px 3px #000, 0 0 6px #000;
 }
 .sky-toggle { background: #15171c; color: white; border: 1px solid #687078; margin-bottom: 1rem; }
