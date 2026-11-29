@@ -779,3 +779,17 @@ nav a[aria-current="page"] {
         text-align: center;
     }
 }
+
+/* Distant stars tile across the full page behind its content. */
+html body {
+    min-height: 100vh;
+    background-color: #080b14;
+    background-image:
+        radial-gradient(circle at 18% 31%, #eff6ff 1px, transparent 1.85px),
+        radial-gradient(circle at 62% 74%, #a5c2e7 0.8px, transparent 1.65px),
+        radial-gradient(circle at 41% 18%, #c9d6ec 0.7px, transparent 1.5px),
+        radial-gradient(circle at 83% 56%, #ebdccc 1px, transparent 1.8px),
+        radial-gradient(circle at 37% 86%, #9ab0c7 0.8px, transparent 1.5px);
+    background-size: 157px 149px, 183px 173px, 137px 161px, 277px 239px, 211px 191px;
+}
+.background-animation { display: none; }

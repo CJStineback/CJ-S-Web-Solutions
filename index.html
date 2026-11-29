@@ -5,19 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CJ'S Web Solutions | Home</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="orbit-home.css">
     <link rel="icon" type="image/png" href="images/codeicon.png">
 </head>
 <body>
 
 
-<div class="background-animation">
-    <span></span>
-    <span></span>
-    <span></span>
-    <span></span>
-    <span></span>
-    <span></span>
-</div>
+
 
 <header>
     <nav>
@@ -27,7 +21,7 @@
         </div>
 
         <ul>
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="services.html">Services</a></li>
             <li><a href="portfolio.html">Portfolio</a></li>
             <li><a href="about.html">About</a></li>
@@ -36,15 +30,18 @@
     </nav>
 </header>
 
-<section class="hero">
-    <h2>Custom Websites and Tech Support</h2>
-
-    <p>
-        CJ'S Web Solutions builds clean, modern, and mobile-friendly websites
-        for small businesses, professionals, and growing brands.
-    </p>
-
-    <a href="contact.html" class="btn">Start Your Project</a>
+<main>
+<section class="orbit-hero">
+    <div class="orbit-copy">
+        <h1>Custom websites <em>and tech support.</em></h1>
+        <p>Mobile-friendly websites for small businesses, professionals, and growing brands.</p>
+        <a class="consult" href="contact.html">Book a free consultation <span aria-hidden="true">↗</span></a>
+        <a class="work" href="portfolio.html">Explore my work</a>
+    </div>
+    <div class="space-window">
+        <video muted loop playsinline preload="none" poster="assets/black-hole.webp" data-src="assets/black-hole.mp4" aria-hidden="true"></video>
+        <button hidden type="button" id="motion">Pause motion</button>
+    </div>
 </section>
 
 <section>
@@ -84,6 +81,10 @@
     </div>
 </section>
 
+</main>
 <footer>
     <p>&copy; 2026 CJ'S Web Solutions. All Rights Reserved.</p>
 </footer>
+<script src="orbit-home.js"></script>
+</body>
+</html>
