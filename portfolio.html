@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CJ'S Web Solutions | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="images/codeicon.png">
+    <link rel="icon" type="image/png" href="images/cj-orbit.png">
+    <link rel="stylesheet" href="services.css">
+    <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
     <video class="sky-film" muted loop playsinline preload="none" poster="assets/space-sky.webp" aria-hidden="true"></video>
@@ -23,74 +25,39 @@
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="services.html">Services</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <section class="hero">
-        <h2>Portfolio</h2>
-        <p>
-            A growing collection of websites and projects built by CJ'S Web Solutions.
-        </p>
-    </section>
-
-    <section class="portfolio-container">
-
-        <div class="project-card">
-            <h2>CJ'S Web Solutions</h2>
-            <p>
-                A custom-built business website created with HTML, CSS, GitHub Pages,
-                Cloudflare DNS, a contact form, custom domain, and HTTPS.
-            </p>
-
-            <p><strong>Built With:</strong> HTML, CSS, GitHub Pages, Cloudflare</p>
-
-            <a href="https://cjswebsolutions.com" target="_blank" class="btn">
-                View Project
-            </a>
+<main>
+<section class="planet">
+    <video data-film="assets/portfolio-orbit.mp4" poster="assets/portfolio-orbit.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <div class="intro"><p class="label">Portfolio</p><h1>Selected<br><em>work.</em></h1>
+    <p>Explore a live business website and a local shop concept, from the first lines of code to the customer’s view.</p>
+    <a class="action" href="#work">Explore projects</a></div>
+    <button id="motion" type="button" hidden>Play motion</button>
+</section>
+<section id="work" class="wrap">
+    <article class="showcase">
+        <a class="project-image" href="index.html" aria-label="Explore the CJ’s Web Solutions homepage"><img src="assets/black-hole.webp" alt="The luminous black hole featured on the homepage" loading="lazy"></a>
+        <div><p class="label">Live website</p><h2>CJ’s Web Solutions</h2>
+        <p>A custom site where small businesses can compare packages, send an inquiry, and book a consultation. Built with HTML and CSS, hosted on GitHub Pages with a custom domain and Cloudflare DNS.</p>
+        <a class="project-link" href="index.html">Visit the homepage</a></div>
+    </article>
+    <article class="study"><p class="label">Design concept</p><h2>Local glass shop</h2>
+        <p>A storefront concept for a local glass business. The goal is to help nearby customers find the shop through search and see its services before calling.</p>
+        <div class="gallery">
+        <figure><a href="images/GlassShop.png"><img src="images/GlassShop.png" alt="Glass shop website design" loading="lazy"></a><figcaption>Storefront design</figcaption></figure>
+        <figure><a href="images/Websitecode.png"><img src="images/Websitecode.png" alt="Source code for the website concept" loading="lazy"></a><figcaption>Behind the build</figcaption></figure>
         </div>
-
-        <div class="project-card">
-            <h2>Business Websites</h2>
-            <p>
-              Future project's designed to help a local business build a professional
-                online presence. Will be featured in this section...
-            </p>
-
-            <p><strong>Status:</strong> Coming Soon</p>
-        </div>
-
-        <div class="portfolio-feature-card">
-            <h2>Website Project Ideas</h2>
-
-            <div class="portfolio-screenshots">
-                <img src="images/Websitecode.png" alt="Website code screenshot">
-                <img src="images/GlassShop.png" alt="Glass shop website screenshot">
-            </div>
-
-            <p>
-                A website project focused on improving online visibility for a local glass shop. 
-                The project will include a custom-built website, SEO optimization, and integration with Google My Business.
-            </p>
-
-            <p><strong>Status:</strong> Concept / Inspiration</p>
-        </div>
-
-    </section>
-
-    <section class="cta-section">
-        <h2>Want Your Website Featured Here?</h2>
-        <p class="section-subtitle">
-            Let’s build something professional for your business.
-        </p>
-
-        
-        <a href="contact.html" class="btn">Start a Project</a>
-    </section>
-
+    </article>
+    <div class="inquiry"><h2>What are you building?</h2><a class="action" href="contact.html">Start a project</a></div>
+</section>
+</main>
+<script defer src="services.js"></script>
     <footer>
         <button class="sky-toggle" type="button" hidden>Play starfield</button>
         <p>&copy; 2026 CJ'S Web Solutions. All Rights Reserved.</p>

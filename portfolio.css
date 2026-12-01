@@ -1,0 +1,14 @@
+.showcase,.gallery,.inquiry {display:grid;gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.showcase {grid-template-columns:1.2fr 1fr}
+.project-image img,.gallery img {display:block;width:100%;border:1px solid #394450;border-radius:.85rem}
+.project-image img {aspect-ratio:1.55;object-fit:cover}
+#work h2 {margin:.6rem 0 1rem}
+#work p:not(.label) {max-width:62ch;color:#d1d9e0}
+.project-link {display:inline-block;margin-top:1rem;color:#afe9ff;text-underline-offset:.3em}
+.study,.inquiry {border-top:1px solid #394450;margin-top:4rem;padding-top:3rem}
+.gallery {grid-template-columns:1fr 1fr;align-items:start;margin-top:2rem}
+.gallery img {aspect-ratio:16/10;object-fit:contain;background:#0b1117}
+.gallery figcaption {margin-top:.55rem;color:#cbd4dd}
+.inquiry {grid-template-columns:1fr auto}
+.inquiry .action {margin:0;justify-self:start}
+@media(max-width:760px){.showcase,.gallery,.inquiry {grid-template-columns:1fr}.showcase .project-image {order:1}}
