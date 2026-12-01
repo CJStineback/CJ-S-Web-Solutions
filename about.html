@@ -7,12 +7,14 @@
 
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="images/cj-orbit.png">
+    <link rel="stylesheet" href="services.css">
+    <link rel="stylesheet" href="about.css">
 </head>
 <body>
     <video class="sky-film" muted loop playsinline preload="none" poster="assets/space-sky.webp" aria-hidden="true"></video>
     <script defer src="space-sky.js"></script>
 
-    
+
 
     <header>
         <nav>
@@ -32,62 +34,39 @@
     </header>
 
     <main>
-    <section class="founder-story">
-        <h1>About CJ’s Web Solutions</h1>
-        <div class="founder-photos">
-            <img src="images/Ilovethegrind.jpg" alt="CJ, founder of CJ’s Web Solutions">
-            <!-- To add the second photo, replace the empty span with an img and descriptive alt text. -->
-            <img src="images/MySetUp.jpg" alt="My Setup">
-        </div>
-        <p>Hi, I’m CJ. The creator of cjswebsolutions.com | Established 2026</p>
-        <details>
-            <summary>Read my story</summary>
-            <p>I grew up in Haughton, Louisiana, and by third grade I was already the kid my class turned to when a computer acted up. It was the first thing I felt pride in. In high school, I discovered Command Prompt and ctrl U, Net user was the first command I learned, and I didn't even know what it did lol. With source code I really felt like a hacker, it wasn't till 24 when I truly became a hacker. I know younger me would be proud. I'm self taught I learned off youtube, free coding sites, github, overthewire, and so many more.</p>
-            <p>Like a lot of people, the first thing I wrote was “Hello, world!” In 2026, I started CJ’s Web Solutions. This site is my way of saying hello again. It’s where I build websites, share what I’m learning about cybersecurity, and try out some of my crazier ideas.</p>
-            <p>I hope something you find here gives you a reason to try an idea of your own. Thanks for stopping by.</p>
-        </details>
-    </section>
-
-    <section class="about-section">
-        <h2>What We Believe</h2>
-
-        <div class="service-grid">
-            <div class="service-card">
-                <h3>Professional Design</h3>
-                <p>
-                    Clean, modern websites that look great on both desktop and mobile devices.
-                </p>
+        <section class="planet earth">
+            <video data-film="assets/about-earth.mp4" poster="assets/about-earth.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <div class="intro">
+                <p class="label">About the founder</p>
+                <h1>Hey, I’m <em>CJ.</em></h1>
+                <p>I grew up as the kid people called when a computer acted up. Today I build websites for small businesses, and I still like figuring out what makes things work.</p>
+                <a class="action" href="#story">Meet the builder</a>
             </div>
-
-            <div class="service-card">
-                <h3>Affordable Solutions</h3>
-                <p>
-                    Quality websites at prices that make sense for small businesses and startups.
-                </p>
+            <button id="motion" type="button" hidden>Play motion</button>
+        </section>
+        <section class="wrap biography" id="story">
+            <div class="portraits">
+                <figure><img src="images/Ilovethegrind.jpg" alt="CJ, founder of CJ’s Web Solutions" loading="lazy"><figcaption>CJ, founder</figcaption></figure>
+                <figure><img src="images/MySetUp.jpg" alt="CJ’s computer setup" loading="lazy"><figcaption>My workspace</figcaption></figure>
             </div>
-
-            <div class="service-card">
-                <h3>Long-Term Support</h3>
-                <p>
-                    Ongoing maintenance and support to keep your website running smoothly.
-                </p>
+            <div class="story-copy">
+                <h2>How I got here</h2>
+                <p>In high school I learned that Ctrl+U could show me the source behind a webpage. I remember how wild that felt. Years later, I started CJ’s Web Solutions so I could build sites of my own and help other people get their ideas online.</p>
+                <details><summary>Read my story</summary>
+                    <p>By third grade I was already the class computer guy. Helping someone get their machine working was one of the first things I remember feeling proud of. Later I found Command Prompt. The first command I learned was <code>net user</code>. I had no idea what it did yet, but I wanted to find out.</p>
+                    <p>I’m self-taught. YouTube, free coding sites, and GitHub all played a part. Like a lot of people, the first thing I wrote was “Hello, world!” Starting this business in 2026 was my way of saying hello again.</p>
+                </details>
             </div>
-        </div>
-    </section>
+        </section>
+        <section class="wrap workshop">
+            <p class="label">Personal projects</p><h2>On my workbench</h2>
+            <article><h3>Vesper</h3><p>I’m building a local voice assistant in Python. Getting it to recognize “Vesper” and answer out loud meant connecting a wake-word model, speech recognition, and text-to-speech. Hearing that first “Vesper online” made the pieces feel like one project.</p></article>
+            <article><h3>LabVault</h3><p>I wanted one place for my study notes, so I built a local web app with HTML, CSS, and JavaScript. I can export my notes, move them to another machine, and pick up where I left off.</p></article>
 
-    <section class="cta-section">
-        <h2>Let's Build Something Together</h2>
-
-        <p>
-            Whether you're starting a new business or improving your existing one,
-            CJ'S Web Solutions is here to help.
-        </p>
-
-        <a href="contact.html" class="btn">Contact Me</a>
-    </section>
-
+        </section>
+        <section class="wrap closing"><h2>Got an idea for a website?</h2><p>Tell me what your business does and what you want customers to be able to do online.</p><a class="action" href="contact.html">Talk with CJ</a> <a class="message" href="portfolio.html">Explore my work</a></section>
     </main>
-
+    <script defer src="services.js"></script>
     <footer>
         <button class="sky-toggle" type="button" hidden>Play starfield</button>
         <p>&copy; 2026 CJ'S Web Solutions. All Rights Reserved.</p>
