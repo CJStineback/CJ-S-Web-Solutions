@@ -8,6 +8,8 @@
 
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="images/cj-orbit.png">
+    <link rel="stylesheet" href="services.css">
+    <link rel="stylesheet" href="contact.css">
 </head>
 <body>
     <video class="sky-film" muted loop playsinline preload="none" poster="assets/space-sky.webp" aria-hidden="true"></video>
@@ -32,65 +34,35 @@
         </nav>
     </header>
 
-    <main>
-        <section id="contact" class="contact-page">
-            <div class="contact-intro">
-                <p class="eyebrow">LET'S TALK ABOUT YOUR WEBSITE</p>
-                <h1>Start Your Project</h1>
-                <p>Book a free video consultation to talk through your ideas, or send a message if you would rather start by email.</p>
+    <main id="contact">
+        <section class="planet solar">
+            <video data-film="assets/contact-sun.mp4" poster="assets/contact-sun.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <div class="intro">
+                <p class="label">Contact CJ</p>
+                <h1>Let’s <em>talk.</em></h1>
+                <p>What do you want your website to do for your business? Bring your idea to a free video call, or send me a few lines below.</p>
+                <div class="choices"><a class="action" href="#consultation">Book a free call</a><a href="#write">Send a message</a></div>
             </div>
-
-            <div class="booking-card">
-                <div class="booking-copy">
-                    <p class="eyebrow">FREE CONSULTATION</p>
-                    <h2>Book a 30-Minute Video Call</h2>
-                    <p>Choose an available time below. We will meet online using Cal Video, so there is no travel, account, or software download required.</p>
-
-                    <ul class="booking-details" aria-label="Consultation details">
-                        <li><strong>Length:</strong> 30 minutes</li>
-                        <li><strong>Availability:</strong> Monday–Friday, 6:00–9:30 PM Central</li>
-                        <li><strong>Location:</strong> Online through Cal Video</li>
-                        <li><strong>Cost:</strong> Free</li>
-                    </ul>
-
-                    <a class="btn booking-link" href="https://cal.com/cjswebsolutions/30min" target="_blank" rel="noopener noreferrer">Open Scheduler in a New Tab</a>
-                </div>
-
-                <div class="cal-embed-shell">
-                    <div id="my-cal-inline-30min" class="cal-embed" aria-label="Book a free website consultation"></div>
-                    <noscript>
-                        <p>JavaScript is required for the embedded calendar. <a href="https://cal.com/cjswebsolutions/30min">Open the scheduler here.</a></p>
-                    </noscript>
-                </div>
+            <button id="motion" type="button" hidden>Play motion</button>
+        </section>
+        <section id="consultation" class="wrap">
+            <p class="label">Free consultation</p>
+            <h2>Choose a time to talk</h2>
+            <div class="call-info">
+                <p><strong>30 minutes · Cal Video</strong><br>Monday–Friday, 6:00–9:30 PM Central</p>
+                <a href="https://cal.com/cjswebsolutions/30min" target="_blank" rel="noopener noreferrer">Open calendar in a new tab</a>
             </div>
-
-            <div class="consultation-steps">
-                <h2>How the Consultation Works</h2>
-                <div class="steps-grid">
-                    <article class="step-card">
-                        <span>1</span>
-                        <h3>Pick a Time</h3>
-                        <p>Select a time that works for you and answer a few quick questions about your project.</p>
-                    </article>
-                    <article class="step-card">
-                        <span>2</span>
-                        <h3>Check Your Email</h3>
-                        <p>You will receive a confirmation with the Cal Video meeting link and appointment details.</p>
-                    </article>
-                    <article class="step-card">
-                        <span>3</span>
-                        <h3>Join the Call</h3>
-                        <p>Open the meeting link at your scheduled time. We will discuss your goals, needs, and next steps.</p>
-                    </article>
-                </div>
+            <div class="cal-embed-shell">
+                <div id="my-cal-inline-30min" class="cal-embed" aria-label="Book a free website consultation"></div>
+                <noscript><p><a href="https://cal.com/cjswebsolutions/30min">Choose a time on Cal.com</a></p></noscript>
             </div>
-
-            <div class="contact-divider"><span>OR SEND A MESSAGE</span></div>
-
-            <div class="contact-form-card">
-                <h2>Tell Me About Your Project</h2>
-                <p>Not ready to schedule yet? Send a message and I will get back to you by email.</p>
-
+            <details class="call-guide"><summary>How do I join the call?</summary>
+                <p>Pick a time and answer the project questions. Your confirmation email includes a Cal Video link. Open it at your appointment time and allow microphone access so we can talk. If you have a current website or an example you like, bring the link.</p>
+            </details>
+        </section>
+        <section id="write" class="wrap inquiry">
+            <div><p class="label">Email inquiry</p><h2>Tell me about<br>your project.</h2>
+                <p>Tell me a little about your business, what you’d like to build, and any deadline you have in mind. I’ll reply by email.</p></div>
                 <form action="https://formspree.io/f/xgoqbajr" method="POST">
                     <label for="name">Name</label>
                     <input id="name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
@@ -104,10 +76,9 @@
                     <input type="hidden" name="_subject" value="New website inquiry from CJ's Web Solutions">
                     <button type="submit">Send Message</button>
                 </form>
-            </div>
         </section>
     </main>
-
+    <script defer src="services.js"></script>
     <footer>
         <button class="sky-toggle" type="button" hidden>Play starfield</button>
         <p>&copy; 2026 CJ'S Web Solutions. All Rights Reserved.</p>
