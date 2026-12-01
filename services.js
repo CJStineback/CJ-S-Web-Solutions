@@ -1,4 +1,4 @@
-const planet = document.querySelector("#jupiter");
+const planet = document.querySelector("[data-film]");
 const toggle = document.querySelector("#motion");
 const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
 let playRequested = !motionPreference.matches;
@@ -8,7 +8,7 @@ function updatePlayback() {
         planet.pause();
         return;
     }
-    if (!planet.hasAttribute("src")) planet.src = "assets/services-jupiter.mp4";
+    if (!planet.hasAttribute("src")) planet.src = planet.dataset.film;
     planet.play().catch(() => { toggle.textContent = "Play motion"; });
 }
 
