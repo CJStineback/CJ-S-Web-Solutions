@@ -1,0 +1,21 @@
+.solar em {color:#ffd099}
+.solar video {right:0;width:63%;mask-image:linear-gradient(to right,transparent,#000 39%)}
+.choices,.call-info {display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.choices {margin-top:1.5rem}
+.choices .action {margin:0}
+.choices a:not(.action),.call-info a {color:#c2ecff;text-underline-offset:.28em}
+.call-info {justify-content:space-between;margin-bottom:1.5rem;color:#dbe5eb}
+.call-info strong {color:#ffe0b6}
+.call-guide {margin-top:1rem;padding:1rem 0;border-block:1px solid #48505a}
+.call-guide summary {cursor:pointer;color:#c2ecff;font-weight:700}
+.call-guide p {max-width:68ch;padding-top:.8rem}
+.inquiry {border-top:1px solid #48505a;display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(1.5rem,6vw,5rem)}
+.inquiry form {width:100%;margin:0;padding:clamp(1rem,3vw,2.4rem);background:#10161cea;border:1px solid #39434c;border-radius:1rem;gap:.6rem}
+.inquiry label {font-weight:bold}
+.inquiry input,.inquiry textarea {width:100%;background:#161f28;border:1px solid #58636c;margin-bottom:.65rem;font:inherit}
+.inquiry textarea {resize:vertical}
+.inquiry button {align-self:start;border-radius:2rem;background:#aceaff;color:#09212a}
+@media(max-width:760px){
+    .solar video {width:100%;mask-image:linear-gradient(to bottom,#000 65%,transparent)}
+    .inquiry {grid-template-columns:1fr}
+}
