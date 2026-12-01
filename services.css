@@ -1,7 +1,6 @@
 html {background:#070a0d}
-body > header {position:relative;background:#080b0e}
-.planet {position:relative;isolation:isolate;overflow:hidden;background:#000;min-height:32rem;display:grid;align-items:center}
-.planet video {position:absolute;z-index:-1;right:-12%;width:87%;height:100%;object-fit:cover}
+.planet {position:relative;isolation:isolate;overflow:hidden;background:transparent;min-height:32rem;display:grid;align-items:center}
+.planet video {position:absolute;z-index:-1;right:-12%;width:87%;height:100%;object-fit:cover;mix-blend-mode:screen;mask-image:linear-gradient(to right,transparent,#000 24%)}
 .intro,.wrap {width:min(1120px,90%);margin:auto}
 .intro {padding:4rem 0}
 .label {color:#ecb77f;font-size:.88rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}
@@ -22,7 +21,7 @@ body > header {position:relative;background:#080b0e}
 .packages ul {border-top:1px solid #394047;margin-top:1rem;padding:1rem 0 0 1.2rem}
 .packages li::marker {color:#85d9f1}
 .note {margin-top:1.25rem}
-.care {background:#11161a}
+.care {background:rgb(17 22 26 / 72%)}
 .plan {display:grid;grid-template-columns:1fr 2fr 1fr;align-items:baseline;gap:2rem;padding:1.4rem 0;border-top:1px solid #36414a}
 .plan b {text-align:right;font-size:1.5rem;color:#f5cd9f}
 .plan small {font-size:.9rem}
@@ -42,3 +41,5 @@ nav ul {flex-wrap:wrap;justify-content:center;gap:.85rem}
 .wrap h2 {text-align:left;color:#f4f5f7}
 @media(min-width:761px){.planet {padding-block:0}}
 @media(max-width:760px){.planet {padding-bottom:0}}
+
+@media(max-width:760px){.planet video {mask-image:linear-gradient(to bottom,#000 72%,transparent)}}

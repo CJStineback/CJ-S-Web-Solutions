@@ -19,7 +19,7 @@ body {
 /* Navigation */
 
 header {
-    position: sticky;
+    position: relative;
     top: 0;
     background-color: rgba(15, 23, 42, 0.95);
     backdrop-filter: blur(10px);
@@ -824,3 +824,38 @@ body > header {
     .founder-photos { grid-template-columns: minmax(0, 320px); }
     .founder-photos .future-photo { display: none; }
 }
+
+/* An orbital monogram shared by all five page headers. */
+.logo {gap:1.25rem}
+.logo-box {
+    position:relative;
+    width:3.3rem;
+    height:3.3rem;
+    border-radius:50%;
+    border:1px solid #7dbacc;
+    background:radial-gradient(at 30% 18%,#32576e,#112635 55%,#030a13);
+    color:#ecfbff;
+    box-shadow:inset -4px -5px 9px #020810,0 0 14px #70daf425;
+    font:italic bold 1.25rem Georgia,serif;
+}
+.logo-box::before {
+    content:"";
+    position:absolute;
+    inset:19% -18%;
+    transform:rotate(-29deg);
+    border:1px solid #abddea;
+    border-top-color:transparent;
+    border-radius:50%;
+    pointer-events:none;
+}
+.logo-box::after {
+    content:"";
+    position:absolute;
+    top:3%;
+    right:-7%;
+    width:.6rem;
+    height:.6rem;
+    background:#ffdaaa;
+    clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);
+}
+.logo-text {letter-spacing:.15em;color:#e6f7ff}
