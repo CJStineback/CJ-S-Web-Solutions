@@ -6,12 +6,9 @@
     <title>CJ's Web Solutions | Services</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="images/codeicon.png">
+    <link rel="stylesheet" href="services.css">
 </head>
 <body>
-    <video class="sky-film" muted loop playsinline preload="none" poster="assets/space-sky.webp" aria-hidden="true"></video>
-    <script defer src="space-sky.js"></script>
-    
-
     <header>
         <nav>
             <div class="logo">
@@ -21,7 +18,7 @@
 
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="services.html">Services</a></li>
+                <li><a href="services.html" aria-current="page">Services</a></li>
                 <li><a href="portfolio.html">Portfolio</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -29,93 +26,34 @@
         </nav>
     </header>
 
-    <section class="hero">
-        <h2>Our Services</h2>
-
-        <p>
-            Professional website solutions designed to help small businesses
-            establish a strong online presence.
-        </p>
-    </section>
-
-    <section class="services-container">
-        <div class="service-grid">
-            <div class="service-card">
-                <h3>Business Websites</h3>
-                <p>
-                    Custom websites built specifically for local businesses.
-                    Mobile-friendly, professional, and designed to convert visitors
-                    into customers.
-                </p>
-                <p><strong>Starting at $400+</strong></p>
-            </div>
-
-            <div class="service-card">
-                <h3>Portfolio Websites</h3>
-                <p>
-                    Showcase your work with a clean and modern portfolio website.
-                    Perfect for freelancers, artists, photographers, and creators.
-                </p>
-                <p><strong>Starting at $300+</strong></p>
-            </div>
-
-            <div class="service-card">
-                <h3>Landing Pages</h3>
-                <p>
-                    Single-page website built to promote an event, product, or service
-                    with a focused call to action.
-                </p>
-                <p><strong>Starting at $200</strong></p>
-            </div>
+<main>
+    <section class="planet">
+        <video id="jupiter" poster="assets/services-jupiter.webp" muted playsinline loop preload="none" aria-hidden="true"></video>
+        <div class="intro">
+            <p class="label">Web design services</p>
+            <h1>Your business,<br><em>online.</em></h1>
+            <p>Custom websites for local businesses and independent creatives. Pick a starting point, then we’ll talk through the details.</p>
+            <a class="action" href="#builds">Explore pricing</a>
         </div>
+        <button id="motion" hidden type="button">Play motion</button>
     </section>
-
-    <section class="pricing-section">
-        <h2>Website Maintenance Plans</h2>
-
-        <p class="section-intro">
-            Keep your website updated, professional, and running smoothly after launch.
-        </p>
-
-        <div class="pricing-container">
-            <div class="pricing-card">
-                <h3>Standard</h3>
-                <p class="price">$25<span>/month</span></p>
-
-                <ul>
-                    <li>Text updates</li>
-                    <li>Photo replacements</li>
-                    <li>Contact info changes</li>
-                    <li>Broken link fixes</li>
-                    <li>Email support</li>
-                    <li>Up to 30 minutes of updates per month</li>
-                </ul>
-
-                <a href="contact.html" class="btn">Choose Standard</a>
-            </div>
-
-            <div class="pricing-card featured">
-                <h3>Premium</h3>
-                <p class="price">$50<span>/month</span></p>
-
-                <ul>
-                    <li>Everything in Standard</li>
-                    <li>Priority support</li>
-                    <li>Minor design changes</li>
-                    <li>Monthly website review</li>
-                    <li>Content updates and additions</li>
-                    <li>Up to 1 hour of updates per month</li>
-                </ul>
-
-                <a href="contact.html" class="btn">Choose Premium</a>
-            </div>
+    <section id="builds" class="wrap">
+        <p class="label">One-time projects</p>
+        <h2>Choose your build</h2>
+        <div class="packages">
+            <article><h3>Landing page</h3><p>One focused page for a launch, event, or single service.</p><small>Starting at</small><strong>$650</strong><ul><li>Single-page design</li><li>Mobile-friendly layout</li><li>One clear booking or inquiry link</li></ul></article>
+            <article><h3>Portfolio website</h3><p>A home for your work that makes it easy to hire you.</p><small>Starting at</small><strong>$1,200</strong><ul><li>Up to three pages</li><li>Project or photo gallery</li><li>About and inquiry sections</li></ul></article>
+            <article><h3>Business website</h3><p>Help customers explore your services and get in touch.</p><small>Starting at</small><strong>$2,000</strong><ul><li>Up to five pages</li><li>Dedicated service information</li><li>Contact form or booking link</li></ul></article>
         </div>
+        <p class="note">Your quote depends on page count, content, and integrations. We’ll agree on the scope before work begins.</p>
     </section>
-
-    <footer>
-        <button class="sky-toggle" type="button" hidden>Play starfield</button>
-        <p>&copy; 2026 CJ'S Web Solutions. All Rights Reserved.</p>
-    </footer>
-
-</body>
-</html>
+    <section class="care"><div class="wrap">
+        <p class="label">After launch</p><h2>Website care</h2>
+        <div class="plan"><h3>Standard</h3><p>Text and photo changes, contact updates, broken link fixes, and email support. Includes up to 30 minutes of edits per month.</p><b>$60 <small>/ month</small></b></div>
+        <div class="plan"><h3>Premium</h3><p>Standard care plus priority support, a monthly site review, and minor design changes. Includes up to one hour of edits per month.</p><b>$120 <small>/ month</small></b></div>
+    </div></section>
+    <section class="wrap closing"><h2>Have a project in mind?</h2><p>Talk through your goals and budget with CJ on a free 30-minute call.</p><a class="action" href="https://cal.com/cjswebsolutions/30min">Book a free consultation</a> <a class="message" href="contact.html">Send a message</a></section>
+</main>
+<footer><p>&copy; 2026 CJ’s Web Solutions. All Rights Reserved.</p></footer>
+<script src="services.js"></script>
+</body></html>
