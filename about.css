@@ -1,0 +1,19 @@
+.earth .label,.workshop .label {color:#a9dcf6}
+.earth em {color:#c7efff}
+.earth video {right:0;width:66%;mask-image:linear-gradient(to right,transparent,#000 27%)}
+.biography {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+.portraits {display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.portraits figure {min-width:0}
+.portraits img {width:100%;aspect-ratio:4/5;display:block;object-fit:cover;border:1px solid #496070;border-radius:.8rem}
+.portraits figcaption {color:#b7c8d3;margin-top:.5rem}
+.story-copy p,.workshop article p {line-height:1.75;color:#d4dfe5}
+.story-copy details {margin-top:1rem;border-block:1px solid #435462;padding:1rem 0}
+.story-copy summary {cursor:pointer;color:#b5e5ff;font-weight:bold}
+.story-copy details p {margin-top:1rem}
+.workshop {border-block:1px solid #435462}
+.workshop article {display:grid;grid-template-columns:minmax(8rem,1fr) 2.5fr;gap:2rem;padding:1.25rem 0;border-top:1px solid #36414a}
+.workshop h3 {font-size:1.5rem}
+@media(max-width:760px){
+    .earth video {width:100%;mask-image:linear-gradient(to bottom,#000 70%,transparent)}
+    .biography,.workshop article {grid-template-columns:1fr;gap:1rem}
+}
